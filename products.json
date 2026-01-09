@@ -5,13 +5,12 @@
     "price": 3500,
     "image": "https://i.postimg.cc/cJKFBgCT/Snimok-ekrana-2026-01-09-v-09-45-28.png",
     "category": "Одежда"
-  }
-]
-,
+  },
   {
     "id": 2,
     "name": "Шорты Adidas",
     "price": 2800,
-    "image": "https://i.postimg.cc/...",
+    "image": "https://placehold.co/300x300/white/gray?text=Adidas+Shorts",
     "category": "Одежда"
   }
+]
